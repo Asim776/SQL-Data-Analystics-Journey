@@ -1,5 +1,6 @@
 # SQL-Data-Analystics-Journey
 Documenting my SQL &amp; Data Analytics journey with real-world practice queries in MySQL.
+
 ####### Level 1: Filtering & Pattern Matching (SELECT, WHERE, LIKE, DISTINCT)
 1) HR Audit (Unique Roles): HR wants to see how many distinct job positions exist in the department without any duplicates. Retrieve all unique occupation values from the employee_salary table.
 
